@@ -1,0 +1,17 @@
+rotorLoads
+{
+    type            forces;
+    libs            ("libforces.so");
+    patches         (rotor);
+
+    p               p;
+    U               U;
+    rho             rhoInf;
+    rhoInf          1.225;
+    pRef            0;
+
+    CofR            (0 0 0);
+    writeControl    timeStep;
+    writeInterval   1;
+    log             yes;
+}

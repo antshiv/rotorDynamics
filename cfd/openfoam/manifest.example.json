@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "source": "openfoam",
+  "run_id": "replace-me",
+  "propeller_id": "replace-me",
+  "geometry_revision": "replace-me",
+  "geometry_sha256": "replace-me",
+  "openfoam_version": "14",
+  "solver": "replace-me",
+  "rotation_model": "MRF",
+  "diameter_m": 0.254,
+  "centre_of_rotation_m": [0.0, 0.0, 0.0],
+  "rotor_axis": [0.0, 0.0, -1.0],
+  "angular_speed_rad_s": 628.3185307179587,
+  "axial_velocity_m_s": 0.0,
+  "air_density_kg_m3": 1.225,
+  "mesh_cells": 0,
+  "mesh_revision": "replace-me",
+  "turbulence_model": "replace-me",
+  "steady_acceptance": "replace-me",
+  "git_commit": "replace-me"
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "propeller_id": "prop-10x45-rev-a",
+  "units": "SI",
+  "blade_count": 2,
+  "hub_radius_m": 0.015,
+  "tip_radius_m": 0.127,
+  "rotation_direction": "ccw",
+  "stations": [
+    {
+      "radius_fraction": 0.2,
+      "chord_m": 0.028,
+      "twist_deg": 24.0,
+      "airfoil": "replace-me"
+    },
+    {
+      "radius_fraction": 0.6,
+      "chord_m": 0.022,
+      "twist_deg": 14.0,
+      "airfoil": "replace-me"
+    },
+    {
+      "radius_fraction": 1.0,
+      "chord_m": 0.012,
+      "twist_deg": 6.0,
+      "airfoil": "replace-me"
+    }
+  ]
+}
